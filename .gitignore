@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+output/
+out/
+out2/
+dist/
+build/
+node_modules/
+.env
+kit/
+*.tar.gz
